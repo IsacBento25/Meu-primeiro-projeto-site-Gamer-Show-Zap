@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    background: #111315;
+    
+}
+
+#logo01 {
+    width: 250px;
+    height: 220px;
+    margin-top: -70px;
+    margin-left: 150px;
+
+}
+
+#logo02 {
+    width: 500px;
+    height: 120px;
+    margin-left: 300px;
+    margin-bottom: 50px;
+}
+
+#input {
+    width: 450px;
+    height: 50px;
+    background: #201914;
+    color: white;
+    margin-left: 50px;
+    position: absolute;
+    top: 40px;
+    outline: none;
+    border: 2px solid #F06B01 
+    
+}
+
+.logomenu {
+    width: 35px;
+    margin-left: 100px;
+    position: relative;
+    top: 10px;
+    cursor: pointer;
+
+}
+
+.logo02 {
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+
+}
+
+#logomenu {
+    width: 70px;
+    margin-left: 300px;
+    position: relative;
+    top: 25px;
+    cursor: pointer;
+}
+
+.bannercentral {
+    margin-top: 30px;
+    margin-left: 330px;
+}
+
+.quadrado {
+    background-color: white;
+    width: 67%;
+    height: 100%;
+    position: absolute;
+    left: 330px;
+    border-radius: 10px;
+    border-style: solid; 
+    border-width: 6px;
+    color: #FF9100
+    
+}
